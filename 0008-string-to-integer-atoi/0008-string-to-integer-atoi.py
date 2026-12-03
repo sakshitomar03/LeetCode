@@ -1,33 +1,33 @@
 class Solution:
     def myAtoi(self, s: str) -> int:
-        n = len(s)
         ans = 0
         sign = 1
-        index = 0
+        n = len(s)
+        i = 0
 
-        #1. whitespace
-        while index<n and s[index]==" ":
-            index+=1
-
-        #1. signedness
-        if index<n and s[index] in ('-', '+'):
-            if s[index]=='-':
-                sign = -1
-            index+=1
-
-        #1. conversion
-        while index<n and s[index].isnumeric():
-            ans = ans*10+int(s[index])
-            index+=1
+        # 1. whitespace
+        while i<n and s[i]==" ":
+            i+=1
         
+        # 2. signedness
+        if i<n and s[i] in ('-', '+'):
+            if s[i]=='-':
+                sign = -1
+            i+=1
+        
+        # 3. number
+        while i<n and s[i].isnumeric():
+            ans = ans * 10 + int(s[i])
+            i+=1
+
         ans *= sign
 
-        #1. rounding
-        MIN_INT, MAX_INT = -1*(2**31), (2**31)-1
+        # 4. conversion
+        INT_MIN, INT_MAX = -1*(2**31), (2**31)-1
 
-        if ans < MIN_INT:
-            return MIN_INT 
-        elif ans > MAX_INT:
-            return MAX_INT
+        if ans < INT_MIN:
+            return INT_MIN
+        elif ans > INT_MAX:
+            return INT_MAX
         else:
             return ans
