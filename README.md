@@ -5,4 +5,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/sakshitomar03/LeetCode/tree/master/0008-string-to-integer-atoi) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/sakshitomar03/LeetCode/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/sakshitomar03/LeetCode/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
