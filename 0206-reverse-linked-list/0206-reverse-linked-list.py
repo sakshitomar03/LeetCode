@@ -5,6 +5,20 @@
 #         self.next = next
 class Solution:
     def reverseList(self, head: ListNode | None) -> ListNode | None:
+        if not head:
+            return None
+
+        prev, curr = None, head
+
+        while curr:
+            next_node = curr.next
+            curr.next = prev
+            prev = curr
+            curr = next_node
+
+        return prev
+        
+        
         # # if head.next is None:
         # #     return head
 
@@ -21,14 +35,14 @@ class Solution:
 
 
         # Recursive => TC: O(n), SC: O(n)
-        if not head:
-            return None
+        # if not head:
+        #     return None
 
-        newHead = head
+        # newHead = head
 
-        if head.next:
-            newHead = self.reverseList(head.next)
-            head.next.next = head
+        # if head.next:
+        #     newHead = self.reverseList(head.next)
+        #     head.next.next = head
         
-        head.next = None
-        return newHead
+        # head.next = None
+        # return newHead
