@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sakshitomar03/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/sakshitomar03/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/sakshitomar03/LeetCode/tree/master/0008-string-to-integer-atoi) |
 | [0058-length-of-last-word](https://github.com/sakshitomar03/LeetCode/tree/master/0058-length-of-last-word) |
 ## Linked List
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/sakshitomar03/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0141-linked-list-cycle](https://github.com/sakshitomar03/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0876-middle-of-the-linked-list](https://github.com/sakshitomar03/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 ## Hash Table
@@ -49,4 +51,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/sakshitomar03/LeetCode/tree/master/0066-plus-one) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/sakshitomar03/LeetCode/tree/master/0005-longest-palindromic-substring) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/sakshitomar03/LeetCode/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
