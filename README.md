@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sakshitomar03/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/sakshitomar03/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0347-top-k-frequent-elements](https://github.com/sakshitomar03/LeetCode/tree/master/0347-top-k-frequent-elements) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/sakshitomar03/LeetCode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sakshitomar03/LeetCode/tree/master/0018-4sum) |
 | [0066-plus-one](https://github.com/sakshitomar03/LeetCode/tree/master/0066-plus-one) |
+| [0347-top-k-frequent-elements](https://github.com/sakshitomar03/LeetCode/tree/master/0347-top-k-frequent-elements) |
 ## Math
 |  |
 | ------- |
@@ -84,4 +86,25 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/sakshitomar03/LeetCode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sakshitomar03/LeetCode/tree/master/0018-4sum) |
+| [0347-top-k-frequent-elements](https://github.com/sakshitomar03/LeetCode/tree/master/0347-top-k-frequent-elements) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/sakshitomar03/LeetCode/tree/master/0347-top-k-frequent-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/sakshitomar03/LeetCode/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/sakshitomar03/LeetCode/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/sakshitomar03/LeetCode/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/sakshitomar03/LeetCode/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
